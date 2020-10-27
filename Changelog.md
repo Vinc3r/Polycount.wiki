@@ -2,10 +2,10 @@ _Changelog of in-dev version is [available here](https://github.com/Vinc3r/Polyc
 
 ## [v2020.10.27](https://github.com/Vinc3r/Polycount/releases/tag/v2020.10.27)
 
-- New: addon have now Preferences
+- New: addon have now [Preferences](https://github.com/Vinc3r/Polycount/wiki/Documentation#preferences)
   - Some stats (Verts, Tris or Area) can be disabled
   - Large numbers can be trimed
-- New: fast options (next to Only selected checkbox)
+- New: [fast options](https://github.com/Vinc3r/Polycount/wiki/Documentation#scene-panel) (next to Only selected checkbox)
   - Ability to select nGons objects
 - Documentation moved from Readme to [Wiki](https://github.com/Vinc3r/Polycount/wiki)
 
