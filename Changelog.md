@@ -7,7 +7,7 @@ _Changelog of in-dev version is [available here](https://github.com/Vinc3r/Polyc
   - Large numbers can be trimed
 - New: fast options (next to Only selected checkbox)
   - Ability to select nGons objects
-- Documentation moved from Readme to Wiki
+- Documentation moved from Readme to [Wiki](https://github.com/Vinc3r/Polycount/wiki)
 
 ## [v2020.03.23](https://github.com/Vinc3r/Polycount/releases/tag/v2020.03.23)
 
