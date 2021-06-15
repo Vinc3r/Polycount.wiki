@@ -1,5 +1,9 @@
 _Changelog of in-dev version is [available here](https://github.com/Vinc3r/Polycount/blob/master/changelog-dev.md#in-development-changelog)._
 
+## [2021.06.15](https://github.com/Vinc3r/Polycount/releases/tag/2021.06.15)
+
+- Fix compatibility with 2.93 LTS
+
 ## [v2020.10.27](https://github.com/Vinc3r/Polycount/releases/tag/v2020.10.27)
 
 - New: addon have now [Preferences](https://github.com/Vinc3r/Polycount/wiki/Documentation#preferences)
